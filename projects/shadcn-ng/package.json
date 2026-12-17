@@ -1,0 +1,13 @@
+{
+  "name": "@ngx-shadcn/ui",
+  "version": "2.1.0",
+  "peerDependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@angular/forms": "^21.0.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^3.0.0"
+  },
+  "sideEffects": false
+}

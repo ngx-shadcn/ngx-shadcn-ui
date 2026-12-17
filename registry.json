@@ -1,0 +1,721 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "ngx-shadcn",
+  "homepage": "https://github.com/qaashah/shadcn-ng",
+  "version": "2.1.0",
+  "items": [
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/accordion/accordion.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/alert/alert.ts"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/alert-dialog/alert-dialog.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/aspect-ratio/aspect-ratio.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "attachment",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/attachment/attachment.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/avatar/avatar.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/badge/badge.ts"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/breadcrumb/breadcrumb.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "bubble",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/bubble/bubble.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/button/button.ts"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "button-group",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/button-group/button-group.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/calendar/calendar.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/card/card.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/carousel/carousel.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "chart",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/chart/chart.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/checkbox/checkbox.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "code-block",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/code-block/code-block.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/collapsible/collapsible.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/combobox/combobox.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/command/command.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/context-menu/context-menu.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "data-table",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/data-table/data-table.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/date-picker/date-picker.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/dialog/dialog.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "direction",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/direction/direction.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/drawer/drawer.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/dropdown-menu/dropdown-menu.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "empty",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/empty/empty.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/field/field.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/hover-card/hover-card.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/input/input.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "input-group",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/input-group/input-group.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "input-otp",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/input-otp/input-otp.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "item",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/item/item.ts"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/kbd/kbd.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/label/label.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "marker",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/marker/marker.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "menubar",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/menubar/menubar.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "message",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/message/message.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "message-scroller",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/message-scroller/message-scroller.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "native-select",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/native-select/native-select.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/navigation-menu/navigation-menu.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/pagination/pagination.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/popover/popover.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/progress/progress.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "questionnaire",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/questionnaire/questionnaire.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/radio-group/radio-group.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/resizable/resizable.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/scroll-area/scroll-area.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/select/select.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/separator/separator.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/sheet/sheet.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/sidebar/sidebar.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/skeleton/skeleton.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/slider/slider.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/spinner/spinner.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/switch/switch.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/table/table.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/tabs/tabs.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/textarea/textarea.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/toast/toast.service.ts",
+        "projects/shadcn-ng/src/lib/components/toast/toaster.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/toggle/toggle.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/toggle-group/toggle-group.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/tooltip/tooltip.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    },
+    {
+      "name": "trace",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/trace/trace.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "typography",
+      "type": "registry:ui",
+      "files": [
+        "projects/shadcn-ng/src/lib/components/typography/typography.ts"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "utils/cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@ngx-shadcn/ui",
+  "version": "2.1.0",
+  "peerDependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@angular/forms": "^21.0.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^3.0.0"
+  },
+  "sideEffects": false,
+  "module": "fesm2022/ngx-shadcn-ui.mjs",
+  "typings": "types/ngx-shadcn-ui.d.ts",
+  "exports": {
+    "./package.json": {
+      "default": "./package.json"
+    },
+    ".": {
+      "types": "./types/ngx-shadcn-ui.d.ts",
+      "default": "./fesm2022/ngx-shadcn-ui.mjs"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

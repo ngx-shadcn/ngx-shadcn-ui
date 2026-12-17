@@ -1,0 +1,34 @@
+{
+  "name": "@ngx-shadcn/ui",
+  "version": "2.1.0",
+  "description": "Full Angular v21 port of shadcn/ui (https://github.com/shadcn-ui/ui) \u2014 standalone, zoneless, Signal-based, Tailwind CSS v4, copy-and-own CLI.",
+  "scripts": {
+    "build:lib": "ng build shadcn-ng",
+    "test": "vitest run",
+    "cli": "node ./cli/index.mjs"
+  },
+  "dependencies": {
+    "@angular/common": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/forms": "^21.2.0",
+    "@angular/platform-browser": "^21.2.0",
+    "@angular/router": "^21.2.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.0.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.2.0",
+    "@angular/cli": "^21.2.0",
+    "@angular/compiler-cli": "^21.2.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "ng-packagr": "^21.2.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.12"
+  },
+  "bin": {
+    "shadcn-ng": "cli/index.mjs"
+  }
+}

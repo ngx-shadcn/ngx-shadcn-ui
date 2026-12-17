@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "shadcn-ng": {
+      "projectType": "library",
+      "root": "projects/shadcn-ng",
+      "sourceRoot": "projects/shadcn-ng/src",
+      "prefix": "ui",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/shadcn-ng/ng-package.json"
+          },
+          "configurations": {
+            "production": { "tsConfig": "projects/shadcn-ng/tsconfig.lib.prod.json" },
+            "development": { "tsConfig": "projects/shadcn-ng/tsconfig.lib.json" }
+          },
+          "defaultConfiguration": "production"
+        }
+      }
+    }
+  }
+}
